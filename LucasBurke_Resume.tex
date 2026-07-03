@@ -1,0 +1,142 @@
+%==============================================================
+%  Lucas Cassin Cruz Burke — Resume
+%  Custom design: two-column, Charter, petrol-blue accent
+%  Compile: latexmk -pdf LucasBurke_Resume.tex
+%==============================================================
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[letterpaper,top=1.0cm,bottom=1.0cm,left=1.3cm,right=1.3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{XCharter}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{paracol}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+
+%---------------- Colors ----------------
+\definecolor{accent}{HTML}{0F4C5C}   % deep petrol blue
+\definecolor{ink}{HTML}{222222}      % near-black body text
+\definecolor{slate}{HTML}{5A6268}    % secondary gray
+\definecolor{hairline}{HTML}{C9CDD0} % light rules
+
+\color{ink}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+\raggedbottom
+
+%---------------- Section styling ----------------
+\titleformat{\section}
+  {\large\scshape\color{accent}}{}{0em}{}
+  [{\vspace{1pt}{\color{accent}\rule{24pt}{1.6pt}}{\color{hairline}\rule{\dimexpr\linewidth-24pt\relax}{0.5pt}}\vspace{-2pt}}]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+%---------------- Entry macros ----------------
+% \entry{Title}{Dates}{Organization}{Location}
+\newcommand{\entry}[4]{%
+  \vspace{2pt}%
+  {\textbf{#1}}\hfill{\small\scshape\color{accent}#2}\\[0.5pt]
+  {\small\itshape\color{slate}#3\ifx&#4&\else\ \textbullet\ #4\fi}\par\vspace{1pt}}
+
+% Tight accent-bulleted lists
+\setlist[itemize]{leftmargin=10pt,itemsep=1pt,parsep=0pt,topsep=1pt,
+  label={\textcolor{accent}{\footnotesize\textbullet}}}
+
+% Sidebar skill group
+\newcommand{\skillgroup}[2]{{\small\textbf{\color{ink}#1}}\\[0.5pt]{\small #2}\par\vspace{4pt}}
+
+% Header contact item
+\newcommand{\contact}[2]{{\color{accent}#1}\hspace{3pt}#2}
+
+\begin{document}
+
+%================ HEADER ================
+\begin{center}
+  {\Huge\scshape\textls[60]{Lucas Cassin Cruz Burke}}\\[4pt]
+  {\color{slate}\itshape Senior Data Engineer \ \textperiodcentered\ \ Data Platforms, Analytics \& AI Solutions for Pharmaceutical Manufacturing}\\[6pt]
+  {\small
+   \contact{\faPhone}{(317) 617-8663}\hspace{10pt}
+   \contact{\faEnvelope}{\href{mailto:burkelucas@me.com}{burkelucas@me.com}}\hspace{10pt}
+   \contact{\faLinkedin}{\href{https://www.linkedin.com/in/lucas-burke/}{lucas-burke}}\hspace{10pt}
+   \contact{\faGithub}{\href{https://github.com/cassincruz}{cassincruz}}\hspace{10pt}
+   \contact{\faKaggle}{\href{https://www.kaggle.com/lccburk}{lccburk}}}\\[6pt]
+  {\color{accent}\rule{\linewidth}{1.6pt}}
+\end{center}
+\vspace{-4pt}
+
+%================ BODY ================
+\columnratio{0.645}
+\setlength{\columnsep}{16pt}
+\begin{paracol}{2}
+
+%---------------- MAIN COLUMN ----------------
+\section{Experience}
+
+\entry{Sr.\ Data Engineer, LP1 Manufacturing Site}{Oct 2023 -- Present}{Eli Lilly and Company}{Lebanon, IN}
+\begin{itemize}
+  \item Site data engineer for LP1, Lilly's \$9B+ Lebanon API manufacturing site and the largest manufacturing investment in company history, designing and delivering data solutions across the entire site operation.
+  \item Built deviation analytics solution on Databricks and Power BI using open-source text embeddings, t-SNE, and dynamic k-means clustering to interactively visualize and group historical deviations, with AI-generated cluster labels and an embedded custom Power App for reviewing and annotating deviations.
+  \item Developed Power BI solution with embedded Power App and interactive Visio component enabling LP1 nodes to collaboratively track equipment beneficial use status; demoed to Lilly's Board of Directors as a premier data solution.
+  \item Created custom JavaScript ``tramline'' application tracking QC Labs equipment status, connected to a Smartsheet backend via Azure Functions and deployed from GitHub as an Azure Static Web App.
+  \item Lead site strategy for data products and Claude AI deployment, presenting cybersecurity-compliant patterns for connecting Claude applications to live data via Power BI, Azure, and Databricks, expanding Tech@Lilly's role in enabling the business to leverage AI tools and development.
+\end{itemize}
+
+\entry{Data Scientist}{Oct 2023 -- Mar 2024}{CDR.fyi}{Remote}
+\begin{itemize}
+  \item Developed stochastic model to forecast and visualize purchases and deliveries of carbon dioxide removal globally.
+\end{itemize}
+
+\entry{Service Delivery Lead}{Jul 2021 -- Sep 2022}{Eli Lilly and Company}{Indianapolis, IN}
+\begin{itemize}
+  \item Led operational support and service upgrades across cloud-based SaaS services in the Legal Contracts area.
+  \item Led data cleanup and migration of 100K+ contracts to Azure cloud-based SaaS solution from legacy system.
+\end{itemize}
+
+\entry{Operations Support Lead \& Analyst}{Jan 2019 -- Jul 2021}{Eli Lilly and Company}{Indianapolis, IN}
+\begin{itemize}
+  \item Leveraged Python for efficient report generation, data cleanup, and strategic data extraction.
+  \item Devised automated data extraction and visualization solutions using Python, Selenium, and Power BI.
+\end{itemize}
+
+\entry{Intern, Open Innovation \& Drug Discovery}{May 2017 -- Aug 2017}{Eli Lilly and Company}{Indianapolis, IN}
+\begin{itemize}
+  \item Analyzed drug patents and extracted chemical structure data using Chemcurator.
+  \item Implemented machine learning workflows in KNIME for compound disclosure risk assessments.
+\end{itemize}
+
+\entry{Research Assistant}{Mar 2015 -- Jun 2016}{IUPUI Physics Department}{Indianapolis, IN}
+\begin{itemize}
+  \item Analyzed small angle neutron scattering data to study fibrinogen polymerization in blood clots; co-authored peer-reviewed findings in \textit{Biophysical Journal}.
+\end{itemize}
+
+%---------------- SIDEBAR ----------------
+\switchcolumn
+
+\section{Education}
+\entry{University of Washington}{2023}{MS, Applied \& Computational Mathematics}{}
+{\small GPA 3.76 \ \textperiodcentered\ Mathematics of Machine Learning Journal Club}\par\vspace{5pt}
+\entry{UC Santa Barbara}{2018}{BS, Physics}{}
+
+\section{Technical Skills}
+\skillgroup{Languages}{Python, JavaScript, SQL, C++, Bash, PowerShell, MATLAB, Mathematica, \LaTeX}
+\skillgroup{Data \& Cloud}{Databricks, Power BI, Power Apps, Azure (Functions, Static Web Apps), AWS, Docker, Git, Smartsheet, SharePoint}
+\skillgroup{ML \& Analytics}{PyTorch, Scikit-Learn, SciPy, Pandas, NumPy, Polars, Darts, Plotly, Matplotlib, Seaborn, Selenium}
+\skillgroup{AI Engineering}{Claude application deployment, text embeddings, clustering \& dimensionality reduction (t-SNE, k-means)}
+
+\section{Certifications}
+{\small Agile-Scrum Certified\\[1pt] ITIL Certified}\par
+
+\section{Languages}
+{\small English (native)\\[1pt] Spanish (fluent)\\[1pt] French (proficient)}\par
+
+\section{Publication}
+{\small ``Small Angle Neutron Scattering of Fibrinogen Polymerization Kinetics,'' \textit{Biophysical Journal}. Presented at the 2016 Biophysical Society Meeting, Los Angeles, CA.}\par
+
+\end{paracol}
+
+\end{document}
