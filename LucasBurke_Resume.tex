@@ -44,7 +44,7 @@
   {\small\itshape\color{slate}#3\ifx&#4&\else\ \textbullet\ #4\fi}\par\vspace{1pt}}
 
 % Tight accent-bulleted lists
-\setlist[itemize]{leftmargin=10pt,itemsep=1pt,parsep=0pt,topsep=1pt,
+\setlist[itemize]{leftmargin=10pt,itemsep=0.5pt,parsep=0pt,topsep=1pt,
   label={\textcolor{accent}{\footnotesize\textbullet}}}
 
 % Sidebar skill group
@@ -80,8 +80,9 @@
 \entry{Sr.\ Data Engineer, LP1 Manufacturing Site}{Mar 2024 -- Present}{Eli Lilly and Company}{Lebanon, IN}
 \begin{itemize}
   \item Site data engineer for LP1, Lilly's \$9B+ Lebanon API manufacturing site and the largest manufacturing investment in company history, designing and delivering data solutions across the entire site operation.
-  \item Built deviation analytics solution on Databricks and Power BI using open-source text embeddings, t-SNE, and dynamic k-means clustering to interactively visualize and group historical deviations, with AI-generated cluster labels and an embedded custom Power App for reviewing and annotating deviations.
+  \item Built deviation analytics solution on Databricks and Power BI using open-source text embeddings, t-SNE, and dynamic k-means clustering to visualize and group historical deviations, with AI-generated cluster labels and an embedded Power App for review and annotation.
   \item Developed Power BI solution with embedded Power App and interactive Visio component enabling LP1 nodes to collaboratively track equipment beneficial use status; demoed to Lilly's Board of Directors as a premier data solution.
+  \item Designed Power BI semantic models across site data domains, including a model ingesting Primavera P6 scheduling data that powers an interactive project tracking report.
   \item Created custom JavaScript ``tramline'' application tracking QC Labs equipment status, connected to a Smartsheet backend via Azure Functions and deployed from GitHub as an Azure Static Web App.
   \item Lead site strategy for data products and Claude AI deployment, presenting cybersecurity-compliant patterns for connecting Claude applications to live data via Power BI, Azure, and Databricks, expanding Tech@Lilly's role in enabling the business to leverage AI tools and development.
 \end{itemize}
@@ -105,13 +106,12 @@
 
 \entry{Intern, Open Innovation \& Drug Discovery}{May 2017 -- Aug 2017}{Eli Lilly and Company}{Indianapolis, IN}
 \begin{itemize}
-  \item Analyzed drug patents and extracted chemical structure data using Chemcurator.
-  \item Implemented machine learning workflows in KNIME for compound disclosure risk assessments.
+  \item Analyzed drug patents and extracted chemical structure data using Chemcurator; implemented machine learning workflows in KNIME for compound disclosure risk assessments.
 \end{itemize}
 
 \entry{Research Assistant}{Mar 2015 -- Jun 2016}{IUPUI Physics Department}{Indianapolis, IN}
 \begin{itemize}
-  \item Analyzed small angle neutron scattering data to study fibrinogen polymerization in blood clots; co-authored peer-reviewed findings in \textit{Biophysical Journal}.
+  \item Analyzed small angle neutron scattering data to study fibrinogen polymerization in blood clots (peer-reviewed; see Publication).
 \end{itemize}
 
 %---------------- SIDEBAR ----------------
