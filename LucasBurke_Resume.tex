@@ -39,12 +39,12 @@
 %---------------- Entry macros ----------------
 % \entry{Title}{Dates}{Organization}{Location}
 \newcommand{\entry}[4]{%
-  \vspace{1.2pt}%
+  \vspace{1pt}%
   {\textbf{#1}}\hfill{\small\scshape\color{accent}#2}\\[0.5pt]
   {\small\itshape\color{slate}#3\ifx&#4&\else\ \textbullet\ #4\fi}\par\vspace{1pt}}
 
 % Tight accent-bulleted lists
-\setlist[itemize]{leftmargin=10pt,itemsep=0.5pt,parsep=0pt,topsep=1pt,
+\setlist[itemize]{leftmargin=10pt,itemsep=0.4pt,parsep=0pt,topsep=0.8pt,
   label={\textcolor{accent}{\footnotesize\textbullet}}}
 
 % Sidebar skill group
@@ -79,13 +79,13 @@
 
 \entry{Sr.\ Data Engineer, LP1 Manufacturing Site}{Mar 2024 -- Present}{Eli Lilly and Company}{Lebanon, IN}
 \begin{itemize}
-  \item Site data engineer for LP1, Lilly's \$9B+ Lebanon API manufacturing site and the largest manufacturing investment in company history, designing and delivering data solutions across the entire site operation.
+  \item Site data engineer for LP1, Lilly's \$9B+ Lebanon API site and the largest manufacturing investment in company history, delivering data solutions across the entire site operation.
   \item Leading site strategy for data products and Claude AI deployment, presenting cybersecurity-compliant patterns for connecting Claude applications to live data via Power BI, Azure, and Databricks, expanding Tech@Lilly's role in business AI enablement.
   \item Leading site delivery and validation of Emerson Real Time Scheduling (RTS) across peptide synthesis, purification, small molecule, and warehouse nodes, and site-wide deployment of Brady Link for lockout/tagout (LOTO).
-  \item Developed Power BI solution with embedded Power App and interactive Visio component enabling LP1 nodes to collaboratively track equipment beneficial use status; demoed to Lilly's Board of Directors as a premier data solution.
-  \item Built deviation analytics solution on Databricks and Power BI using text embeddings, t-SNE, and dynamic k-means clustering to visualize and group historical deviations, with AI-generated labels and an embedded Power App for review and annotation.
+  \item Developed Power BI solution with embedded Power App and interactive Visio component enabling LP1 nodes to track equipment Commissioning and Qualification (C\&Q) status, saving an estimated 2 hours/day across standups and status tracking; demoed to Lilly's Board of Directors as a premier data solution.
+  \item Built deviation analytics solution on Databricks and Power BI using text embeddings, t-SNE, and dynamic k-means clustering to cluster historical deviations, with AI-generated labels and an embedded Power App for review and annotation.
   \item Designed Power BI semantic models across site data domains, including a model ingesting Primavera P6 scheduling data via BigQuery that powers an interactive project tracking report.
-  \item Delivered the site's first AI-developed custom application, using Claude to build a JavaScript QC Labs equipment tracker deployed on Azure cloud infrastructure.
+  \item Delivered the site's first AI-developed application: a Claude-built JavaScript QC Labs equipment tracker on Azure cloud infrastructure, now in daily use and transforming peptide startup workflows.
 \end{itemize}
 
 \entry{Data Scientist}{Oct 2023 -- Mar 2024}{CDR.fyi}{Remote}
@@ -110,17 +110,14 @@
   \item Analyzed drug patents with Chemcurator and implemented machine learning workflows in KNIME for compound disclosure risk assessments.
 \end{itemize}
 
-\entry{Research Assistant}{Mar 2015 -- Jun 2016}{IUPUI Physics Department}{Indianapolis, IN}
-\begin{itemize}
-  \item Analyzed small angle neutron scattering data to study fibrinogen polymerization in blood clots (peer-reviewed; see Publication).
-\end{itemize}
+\entry{Research Assistant}{Mar 2015 -- Jun 2016}{IUPUI Physics Department \textperiodcentered\ peer-reviewed neutron scattering research (see Publication)}{}
 
 %---------------- SIDEBAR ----------------
 \switchcolumn
 
 \section{Education}
 \entry{University of Washington}{2022 -- 2023}{MS, Applied \& Computational Mathematics}{}
-{\small GPA 3.76 \ \textperiodcentered\ Mathematics of Machine Learning Journal Club}\par\vspace{5pt}
+{\small Mathematics of Machine Learning Journal Club}\par\vspace{5pt}
 \entry{UC Santa Barbara}{2018}{BS, Physics}{}
 
 \section{Technical Skills}
