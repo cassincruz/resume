@@ -57,8 +57,7 @@
 
 %================ HEADER ================
 \begin{center}
-  {\Huge\scshape\textls[60]{Lucas Cassin Cruz Burke}}\\[4pt]
-  {\color{slate}\itshape Senior Data Engineer}\\[6pt]
+  {\Huge\scshape\textls[60]{Lucas Cassin Cruz Burke}}\\[8pt]
   {\small
    \contact{\faPhone}{(317) 617-8663}\hspace{10pt}
    \contact{\faEnvelope}{\href{mailto:burkelucas@me.com}{burkelucas@me.com}}\hspace{10pt}
@@ -79,12 +78,13 @@
 
 \entry{Sr.\ Data Engineer, LP1 Manufacturing Site}{Mar 2024 -- Present}{Eli Lilly and Company}{Lebanon, IN}
 \begin{itemize}
-  \item Site data engineer for LP1, Lilly's \$9B+ Lebanon API site. Co-authored the site data strategy and defined a tiered production path for AI-built apps at about \$9 per app per month.
-  \item Co-built a commissioning readiness model joining 21 source systems (2,200 systems, 37 stages), replacing an 87-workbook chain: a 2-hour manual refresh became a 7-minute automated daily run with 42 data-quality checks. Designed, built, and deployed its C\&Q tracking app; demoed it to the site leadership team, who showcased it to Lilly's EVP and President of Manufacturing Operations and proposed it as the site-wide standard.
+  \item Site data engineer for LP1, Lilly's \$9B+ Lebanon API site. Co-authored the site data strategy and defined a governed, low-cost production path for AI-built apps at about \$9 per app per month.
+  \item Co-built a decision-support model joining 21 source systems to track readiness of 2,200 systems across 37 stages, de-risking site readiness and accelerating startup. Replaced an 87-workbook chain: a 2-hour manual refresh became a 7-minute automated daily run with 42 data-quality checks.
+  \item Designed, built, and deployed the C\&Q readiness app on this model; demoed it to the site leadership team, who showcased it to Lilly's EVP and President of Manufacturing Operations and proposed it as the site-wide standard.
   \item Built a Databricks pipeline that embeds, clusters, and LLM-labels thousands of deviations, validated against an independent HDBSCAN run (NMI 0.88), plus a graph linking deviations, change records, and process steps.
   \item Delivered the site's first AI-built app, Tramline, a QC Labs equipment qualification tracker for 150 instruments. Four teams run weekly meetings from it; it earned the team the 2026 LP1 One Team Award.
-  \item Developed a Power BI, Power App, and Visio solution to track equipment C\&Q status across LP1 nodes, saving an estimated 2 hours/day; demoed it to the Group VP of Global API; later shown to Lilly's Board of Directors.
-  \item Designed Power BI semantic models across site domains, including a P6 schedule model on BigQuery (101K activities, 329K dependencies) queryable in plain language via a Claude skill.
+  \item Developed a Power BI, Power App, and Visio solution to track equipment C\&Q status across LP1 nodes, recovering an estimated 2 hours/day (about 500 hours/year) of team time; demoed it to the Group VP of Global API; later shown to Lilly's Board of Directors.
+  \item Modeled the site's Primavera P6 schedule network (101K activities, 329K dependencies) on BigQuery and Power BI to give visibility into projected resource loads and constraints and to surface schedule risks; queryable in plain language via a Claude skill.
   \item Led Brady Link lockout/tagout delivery and validation to go-live (team won a Global HSE Safety Impact award); leading Emerson RTS setup across peptide, small molecule, and warehouse nodes.
 \end{itemize}
 
@@ -121,9 +121,9 @@
 
 \section{Technical Skills}
 \skillgroup{Languages}{Python, SQL, JavaScript, R, Bash, PowerShell}
-\skillgroup{Data \& Cloud}{Databricks (Spark, Delta Lake), BigQuery, Power BI, Power Apps, Azure (Functions, Static Web Apps), AWS, Docker, Git, Smartsheet, SharePoint}
 \skillgroup{ML \& Analytics}{PyTorch, Scikit-Learn, SciPy, Pandas, NumPy, Polars, Darts, Plotly, Matplotlib, Seaborn}
 \skillgroup{AI \& Modeling}{Claude application deployment, MCP, text embeddings, clustering (k-means, HDBSCAN), LLM labeling, stochastic forecasting}
+\skillgroup{Data \& Cloud}{Databricks (Spark, Delta Lake), BigQuery, Power BI, Power Apps, Azure (Functions, Static Web Apps), AWS, Docker, Git, Smartsheet, SharePoint}
 
 \section{Certifications \& Training}
 {\small \textbf{GROW Data Science Apprenticeship}\\Tech@Lilly via Purdue University Global (2024--2025); Manufacturing Analytics Certificate of Achievement.\\[3pt] Agile-Scrum Certified\ \textperiodcentered\ ITIL Certified}\par
