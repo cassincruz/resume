@@ -58,7 +58,7 @@
 %================ HEADER ================
 \begin{center}
   {\Huge\scshape\textls[60]{Lucas Cassin Cruz Burke}}\\[4pt]
-  {\color{slate}\itshape Senior Data Engineer \ \textperiodcentered\ \ Data Platforms, Analytics \& AI Solutions for Pharmaceutical Manufacturing}\\[6pt]
+  {\color{slate}\itshape Senior Data Engineer \ \textperiodcentered\ \ Data Science, Analytics \& AI Solutions for Pharmaceutical Manufacturing}\\[6pt]
   {\small
    \contact{\faPhone}{(317) 617-8663}\hspace{10pt}
    \contact{\faEnvelope}{\href{mailto:burkelucas@me.com}{burkelucas@me.com}}\hspace{10pt}
@@ -79,13 +79,13 @@
 
 \entry{Sr.\ Data Engineer, LP1 Manufacturing Site}{Mar 2024 -- Present}{Eli Lilly and Company}{Lebanon, IN}
 \begin{itemize}
-  \item Site data engineer for LP1, Lilly's \$9B+ Lebanon API site and the largest manufacturing investment in company history, delivering data solutions across the entire site operation.
-  \item Leading site strategy for data products and Claude AI deployment, presenting cybersecurity-compliant patterns for connecting Claude applications to live data via Power BI, Azure, and Databricks, expanding Tech@Lilly's role in business AI enablement.
-  \item Leading site delivery and validation of Emerson Real Time Scheduling (RTS) across peptide synthesis, purification, small molecule, and warehouse nodes, and site-wide deployment of Brady Link for lockout/tagout (LOTO).
-  \item Developed Power BI solution with embedded Power App and interactive Visio component enabling LP1 nodes to track equipment Commissioning and Qualification (C\&Q) status, saving an estimated 2 hours/day across standups and status tracking; demoed to Lilly's Board of Directors as a premier data solution.
-  \item Built deviation analytics solution on Databricks and Power BI using text embeddings, t-SNE, and dynamic k-means clustering to cluster historical deviations, with AI-generated labels and an embedded Power App for review and annotation.
-  \item Designed Power BI semantic models across site data domains, including a model ingesting Primavera P6 scheduling data via BigQuery that powers an interactive project tracking report.
-  \item Delivered the site's first AI-developed application: a Claude-built JavaScript QC Labs equipment tracker on Azure cloud infrastructure, now in daily use and transforming peptide startup workflows.
+  \item Site data engineer for LP1, Lilly's \$9B+ Lebanon API site. Co-authored the site data strategy and defined a tiered production path for AI-built apps at about \$9 per app per month.
+  \item Co-built a commissioning readiness model joining 21 source systems (2,200 systems, 37 stages), replacing an 87-workbook chain: a 2-hour manual refresh became a 7-minute automated daily run with 42 data-quality checks. Designed, built, and deployed its C\&Q tracking app; demoed it to the site leadership team, who showcased it to Lilly's EVP and President of Manufacturing Operations and proposed it as the site-wide standard.
+  \item Built a Databricks pipeline that embeds, clusters, and LLM-labels thousands of deviations, validated against an independent HDBSCAN run (NMI 0.88), plus a graph linking deviations, change records, and process steps.
+  \item Delivered the site's first AI-built app, Tramline, a QC Labs equipment qualification tracker for 150 instruments. Four teams run weekly meetings from it; it earned the team the 2026 LP1 One Team Award.
+  \item Developed a Power BI, Power App, and Visio solution to track equipment C\&Q status across LP1 nodes, saving an estimated 2 hours/day; demoed it to the Group VP of Global API; later shown to Lilly's Board of Directors.
+  \item Designed Power BI semantic models across site domains, including a P6 schedule model on BigQuery (101K activities, 329K dependencies) queryable in plain language via a Claude skill.
+  \item Led Brady Link lockout/tagout delivery and validation to go-live (team won a Global HSE Safety Impact award); leading Emerson RTS setup across peptide, small molecule, and warehouse nodes.
 \end{itemize}
 
 \entry{Data Scientist}{Oct 2023 -- Mar 2024}{CDR.fyi}{Remote}
@@ -101,8 +101,7 @@
 
 \entry{Operations Support Lead \& Analyst}{Jan 2019 -- Jul 2021}{Eli Lilly and Company}{Indianapolis, IN}
 \begin{itemize}
-  \item Leveraged Python for report generation, data cleanup, and data extraction.
-  \item Devised automated data extraction and visualization solutions using Python, Selenium, and Power BI.
+  \item Automated report generation, data cleanup, and extraction with Python, Selenium, and Power BI.
 \end{itemize}
 
 \entry{Intern, Open Innovation \& Drug Discovery}{May 2017 -- Aug 2017}{Eli Lilly and Company}{Indianapolis, IN}
@@ -123,11 +122,15 @@
 \section{Technical Skills}
 \skillgroup{Languages}{Python, SQL, JavaScript, R, Bash, PowerShell}
 \skillgroup{Data \& Cloud}{Databricks (Spark, Delta Lake), BigQuery, Power BI, Power Apps, Azure (Functions, Static Web Apps), AWS, Docker, Git, Smartsheet, SharePoint}
-\skillgroup{ML \& Analytics}{PyTorch, Scikit-Learn, SciPy, Pandas, NumPy, Polars, Darts, Plotly, Matplotlib, Seaborn, Selenium}
-\skillgroup{AI Engineering}{Claude application deployment, text embeddings, clustering \& dimensionality reduction (t-SNE, k-means)}
+\skillgroup{ML \& Analytics}{PyTorch, Scikit-Learn, SciPy, Pandas, NumPy, Polars, Darts, Plotly, Matplotlib, Seaborn}
+\skillgroup{AI \& Modeling}{Claude application deployment, MCP, text embeddings, clustering (k-means, HDBSCAN), LLM labeling, stochastic forecasting}
 
 \section{Certifications \& Training}
 {\small \textbf{GROW Data Science Apprenticeship}\\Tech@Lilly via Purdue University Global (2024--2025); Manufacturing Analytics Certificate of Achievement.\\[3pt] Agile-Scrum Certified\ \textperiodcentered\ ITIL Certified}\par
+
+\section{Honors}
+{\small LP1 One Team Award (2026)\\
+HSE Safety Impact Award (2026, team)}\par
 
 \section{Languages}
 {\small English (native), Spanish (fluent), French (proficient)}\par
